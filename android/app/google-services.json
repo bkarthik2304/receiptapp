@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "723645814857",
+    "project_id": "receiptapp-92ecb",
+    "storage_bucket": "receiptapp-92ecb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:723645814857:android:4d79f906477401ce0fc798",
+        "android_client_info": {
+          "package_name": "com.example.receipt_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDl_fv4zHY9X_evSEifezCXSpruw1PgfI4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
